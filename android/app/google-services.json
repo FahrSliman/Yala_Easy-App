@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "416037404714",
+    "project_id": "yalaeasy-c2d0c",
+    "storage_bucket": "yalaeasy-c2d0c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416037404714:android:92ed895e75c1a193e7c353",
+        "android_client_info": {
+          "package_name": "com.example.yalaeasy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBD9_TFG7UHDF4LBWI_wDzitPxXNPNj2PA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
